@@ -1,0 +1,27 @@
+Kume                                    0      1
+Department: Human Resources          3.33   4.79
+Department: Research & Development  61.57  67.40
+Department: Sales                   35.10  27.81
+OverTime: No                        72.55  71.25
+OverTime: Yes                       27.45  28.75
+BusinessTravel: Non-Travel          12.16   9.17
+BusinessTravel: Travel_Frequently   18.82  18.85
+BusinessTravel: Travel_Rarely       69.02  71.98
+MaritalStatus: Divorced             24.71  20.94
+MaritalStatus: Married              51.76  42.60
+MaritalStatus: Single               23.53  36.46
+JobRole: Healthcare Representative  11.57   7.50
+JobRole: Human Resources             1.18   4.79
+JobRole: Laboratory Technician       7.45  23.02
+JobRole: Manager                    17.65   1.25
+JobRole: Manufacturing Director     12.75   8.33
+JobRole: Research Director          12.75   1.56
+JobRole: Research Scientist          8.04  26.15
+JobRole: Sales Executive            27.25  19.48
+JobRole: Sales Representative        1.37   7.92
+EducationField: Human Resources      1.57   1.98
+EducationField: Life Sciences       40.98  41.35
+EducationField: Marketing           12.75   9.79
+EducationField: Medical             31.37  31.67
+EducationField: Other                4.31   6.25
+EducationField: Technical Degree     9.02   8.96

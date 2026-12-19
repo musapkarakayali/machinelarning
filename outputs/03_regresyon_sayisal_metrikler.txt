@@ -1,0 +1,4 @@
+                  Model   CV_RMSE  MAE_Egitim  MAE_Test   MSE_Egitim     MSE_Test  RMSE_Egitim  RMSE_Test  R2_Egitim  R2_Test  MAPE_Egitim  MAPE_Test
+        Baseline (Mean) 4706.6981   3644.8844 3386.5188 2.215088e+07 2.221786e+07    4706.4723  4713.5823     0.0000  -0.0166       80.947    63.0419
+       Ridge Regression 1148.0682    837.1663  892.2180 1.196997e+06 1.367771e+06    1094.0736  1169.5172     0.9460   0.9374       18.288    17.1603
+Random Forest Regressor 1009.2000    667.8177  801.8299 8.389122e+05 1.179859e+06     915.9215  1086.2133     0.9621   0.9460       15.078    15.2393

@@ -1,0 +1,4 @@
+           Adet  Yuzde
+Attrition             
+No         1233  83.88
+Yes         237  16.12

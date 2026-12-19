@@ -1,0 +1,21 @@
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistem / editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.cursor/
+
+# Ödev yönergesi ve rapor PDF'leri
+*.pdf

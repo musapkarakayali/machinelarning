@@ -1,0 +1,4 @@
+      Eleman_Sayisi  Yuzde
+Kume                      
+0               510  34.69
+1               960  65.31

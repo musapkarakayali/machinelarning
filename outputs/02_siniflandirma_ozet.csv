@@ -1,0 +1,4 @@
+﻿Model,CV_F1,Egitim_F1,Test_F1,Test_Accuracy,Test_Precision,Test_Recall
+Baseline (Most Frequent),0.0,0.0,0.0,0.8401,0.0,0.0
+Logistic Regression,0.5457,0.6258,0.4324,0.8571,0.5926,0.3404
+"ANN - MLP (128,64) alpha=3.0",0.5577,0.8844,0.4304,0.8469,0.5312,0.3617

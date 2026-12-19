@@ -1,0 +1,14 @@
+--- Baseline (Most Frequent) ---
+                 Tahmin: No (0)  Tahmin: Yes (1)
+Gercek: No (0)              247                0
+Gercek: Yes (1)              47                0
+
+--- Logistic Regression ---
+                 Tahmin: No (0)  Tahmin: Yes (1)
+Gercek: No (0)              236               11
+Gercek: Yes (1)              31               16
+
+--- ANN - MLP (128,64) alpha=3.0 ---
+                 Tahmin: No (0)  Tahmin: Yes (1)
+Gercek: No (0)              232               15
+Gercek: Yes (1)              30               17
